@@ -34,13 +34,7 @@ In order to answer that question, we look to use FBI crime statistics to compare
 ### Analysis of the homogeneity of the FBI categories in the master crime list
 Initial [analysis](https://github.com/bffcorianne/cfb_cleanslate_macrime/blob/master/master_crimes_list_analysis.md) of the master crime list by FBI category. 
 
-## Current questions
-* Are the CrimeSolv and FBI NIBRS data identical?
-* How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency.
-* What is the homogeneity of FBI categories in the master crime list?
-
-
-## Other areas to consider
+## Other research topics
 
 The following are additional questions that we may not have explicit data to come up with a concrete number; however, we can layer on some simple heuristics e.g. 
 
@@ -57,3 +51,7 @@ The following are additional questions that we may not have explicit data to com
 * Crimes now legal
 * % mistrial / dropped charges / plea deal
 
+## Current questions
+* Are the CrimeSolv and FBI NIBRS data identical?
+* How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency.
+* What is the homogeneity of FBI categories in the master crime list?
