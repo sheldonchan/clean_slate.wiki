@@ -52,6 +52,7 @@ The following are additional questions that we may not have explicit data to com
 * % mistrial / dropped charges / plea deal
 
 ## Current questions
-* Are the CrimeSolv and FBI NIBRS data identical?
+* Are the CrimeSolv and FBI NIBRS data identical? [Sheldon]
 * How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency.
-* What is the homogeneity of FBI categories in the master crime list?
+* What is the homogeneity of FBI categories in the master crime list? [Corianne]
+* Collection and analysis of Pennsylvania data [Michelle, Edwin and team]
