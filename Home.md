@@ -32,6 +32,7 @@ In order to answer that question, we look to use FBI crime statistics to compare
 ### Mapping of the master crime list to NIBRS incident categories
 
 ### Analysis of the homogeneity of the FBI categories in the master crime list
+Initial [analysis](https://github.com/bffcorianne/cfb_cleanslate_macrime/blob/master/master_crimes_list_analysis.md) of the master crime list by FBI category. 
 
 ## Current questions
 * Are the CrimeSolv and FBI NIBRS data identical?
