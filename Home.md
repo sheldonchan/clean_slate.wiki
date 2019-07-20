@@ -25,7 +25,7 @@ Incident-based data by state, summary data with estimates, and data on specific 
 
 Can we use another state as a proxy for estimating the answers to the questions we are interested? If so, which state can we use? 
 
-In order to answer that question, we look to use FBI crime statistics to compare the categorical crime rate. Based on this [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/State%20proxy%20comparison.ipynb), Pennsylvania offer the closest match in terms of similarities to Massachusetts crime rates. 
+In order to answer this question, we look at FBI crime statistics to compare the crime rates for relevant categories and create a distance metric between each state and Massachusetts. Based on this [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/State%20proxy%20comparison.ipynb), Pennsylvania offers the closest match in terms of similarities in crime rates. 
 
 ## Other analyses / data work
 
