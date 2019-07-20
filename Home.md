@@ -9,27 +9,35 @@ Our current data efforts for the MA clean slate project are towards answering th
 
 ## Primary Data sets
 
-### MA CrimeSolv 
+### [MA State Police CrimeSolv](https://masscrime.chs.state.ma.us/)
 
-[Analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/Arrest%20crime%20statistics.ipynb)
+CrimeSOLV is crime data from police agencies in Massachusetts which report data to the Crime Reporting Unit in the format of the "National Incident Based Reporting System." The majority of police agencies now use this way of reporting their crime data. However, this is an incomplete data source (does not include all cities and towns, e.g. Boston) and cannot be considered state official statistics.
 
-### FBI NIBRS Data
+We can still run a preliminary [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/Arrest%20crime%20statistics.ipynb) of this data.
+
+### [FBI NIBRS Data](https://crime-data-explorer.fr.cloud.gov/downloads-and-docs)
+
+Incident-based data by state, summary data with estimates, and data on specific topics like assaults on law enforcement officers, hate crime, or human trafficking are available for download in CSV files. Data is also available via the Crime Data API access to UCR data. The Uniform Crime Reporting (UCR) Program provided updated data for 2017 on September 24, 2018.
 
 ### SRS
 
 ### State proxy
-Can we use another state as a proxy for estimating the answers to the questions we are interested? If so, which state can we use?
 
-## Other analyses
+Can we use another state as a proxy for estimating the answers to the questions we are interested? If so, which state can we use? 
 
-Crimes
-Master crime list -> FBI categories (NIBRS + UCR)
-Analysis of homogeneity
+In order to answer that question, we look to use FBI crime statistics to compare the categorical crime rate. Based on this [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/State%20proxy%20comparison.ipynb), Pennsylvania offer the closest match in terms of similarities to Massachusetts crime rates. 
+
+## Other analyses / data work
+
+### Mapping of the master crime list to NIBRS incident categories
+
+### Analysis of the homogeneity of the FBI categories in the master crime list
 
 ## Current questions
 * Are the CrimeSolv and FBI NIBRS data identical?
-* How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data?
+* How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency.
 * What is the homogeneity of FBI categories in the master crime list?
+
 
 ## Other areas to consider
 
