@@ -26,6 +26,11 @@ Crimes
 Master crime list -> FBI categories (NIBRS + UCR)
 Analysis of homogeneity
 
+## Current questions
+* Are the CrimeSolv and FBI NIBRS data identical?
+* How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data?
+* What is the homogeneity of FBI categories in the master crime list?
+
 ## Other areas to consider
 
 The following are additional questions that we may not have explicit data to come up with a concrete number; however, we can layer on some simple heuristics e.g. 
