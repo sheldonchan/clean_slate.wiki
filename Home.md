@@ -27,6 +27,8 @@ Can we use another state as a proxy for estimating the answers to the questions 
 
 In order to answer this question, we look at FBI crime statistics to compare the crime rates for relevant categories and create a distance metric between each state and Massachusetts. Based on this [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/State%20proxy%20comparison.ipynb), Pennsylvania offers the closest match in terms of similarities in crime rates. 
 
+The PA data can be found [here](https://ujsportal.pacourts.us/DocketSheets/CP.aspx) is actually charges and conviction data; so, this will not quite an apples to apples comparison to arrest data. 
+
 ## Other analyses / data work
 
 ### Mapping of the master crime list to NIBRS incident categories
