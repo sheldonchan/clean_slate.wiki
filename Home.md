@@ -38,19 +38,16 @@ Initial [analysis](https://github.com/bffcorianne/cfb_cleanslate_macrime/blob/ma
 
 ## Other research topics
 
-The above datasets are limiting in our estimates due to the following questions that we may not have explicit data for. However, we maybe able to apply some simple overlays on the numbers we get above to arrive at a more precise estimate: 
+The above datasets are limiting in our estimates due to the following questions that we may not have explicit data for. However, we maybe able to apply some simple overlays on the numbers we get above to arrive at a more precise estimate. The following are sorted in a manner to prioritize items that have a higher impact to the overall counts: 
 
-* Detailed crime info – E.G.: pot possession over 2 oz. vs. under; motor vehicle offenses
+* Marijuana related arrests
+* Number of crimes committed concurrently / number of people who have uniquely committed a crime
+* Dropped charges 
+* % of people are actually convicted for different types of crimes
+* Motor vehicle offense
 * Percentage of crimes within categories where some crimes are expungable and some are not
-* Number of crimes per person or the number of people with one crime
-* Number of crimes committed concurrently
-* Number of people who have uniquely committed a crime
-* Recidivism rate
-* Dataset with trial outcome - mistrial, charges dropped, etc.
-* What % of people are actually convicted for different types of crimes
-* How long does it take from arrest to conviction (edited) 
-* Time to conviction 
-* Crimes now legal
+* How long does it take from arrest to conviction
+* Crimes now legal ex. marijuana
 * % mistrial / dropped charges / plea deal
 
 ## Open Tasks
@@ -58,10 +55,11 @@ The above datasets are limiting in our estimates due to the following questions 
 * Determine if we have enough PA data to draw meaningful insights. Perform an exploratory data analysis of the parsed PA data and determine whether the rates of crime are at the same rate as those reported at the summary level by the FBI; since, the basis of using PA data as a proxy for MA data is that the two states have comparable rates of crime per capita. If they are not, can we downsample such that they are representative? Do we have similar rates under 21 as Massachusetts? How do we determine whether someone only had one conviction if the summary files are cumulative? Look at the dataset as of now and work backwards?
 * How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency. (ask Sana)
 * Combine FBI NIBRS dataset above with incident data collected for Boston, MBTA etc and run a similar analysis to [here](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/Arrest%20crime%20statistics.ipynb).
-* How do we determine what our error bound is on any estimate we make? What margin of error are we comfortable with? +/- 50k? +/- 100k? (work with Sana)
 * Once the above research topics are marked by number of individuals impacted, focus on all those impacting > 10k. 
 
 ## Active Tasks
-* Prioritize the other research topics above based on the expected impact. ie will the specific topic impact the bottomline number by 10s of people? 100s? 1000s? 10000s? [RM]
-* Are the CrimeSolv and FBI NIBRS data identical? [SC]
+* Process FBI NIBRS data and run it through the workflow logic. [SC]
 * What is the homogeneity of FBI categories in the master crime list? [Corianne]
+* Pennsylvania data - parse summary (files that are of the form MJ-*-summary.pdf) PDF files to extract the following structured data: Name, DOB, Aliases, Location, Docket #, Status (Open or Closed), Disp Event Date, Last Action Date, Statute, Grade, Description, Disposition, OTN (offense tracking #), Last Action, Processing status
+[Abhijit, Ashley, Rahil]
+
